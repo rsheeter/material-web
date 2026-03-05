@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Material 3 Simplified Components</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <script type="importmap">
+    {
+      "imports": {
+        "lit": "https://cdn.jsdelivr.net/npm/lit@3.1.2/+esm",
+        "lit/": "https://cdn.jsdelivr.net/npm/lit@3.1.2/"
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: Roboto, sans-serif;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      background-color: #FEF7FF;
+      color: #1d1b20;
+    }
+    section {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .row {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    h2 { font-weight: 400; margin: 0; border-bottom: 1px solid #cac4d0; padding-bottom: 8px; }
+  </style>
+</head>
+<body>
+
+  <section>
+    <h2>Buttons</h2>
+    <div class="row">
+      <md-button variant="filled">Filled</md-button>
+      <md-button variant="outlined">Outlined</md-button>
+      <md-button variant="text">Text</md-button>
+      <md-button variant="elevated">Elevated</md-button>
+      <md-button variant="tonal">Tonal</md-button>
+      <md-button variant="filled" disabled>Disabled</md-button>
+    </div>
+  </section>
+
+  <section>
+    <h2>Icons & Icon Buttons</h2>
+    <div class="row">
+      <md-icon>face</md-icon>
+      <md-icon>favorite</md-icon>
+      <md-icon-button><md-icon>settings</md-icon></md-icon-button>
+      <md-icon-button variant="filled"><md-icon>search</md-icon></md-icon-button>
+      <md-icon-button variant="tonal"><md-icon>info</md-icon></md-icon-button>
+      <md-icon-button variant="outlined"><md-icon>person</md-icon></md-icon-button>
+      <md-icon-button disabled><md-icon>block</md-icon></md-icon-button>
+    </div>
+  </section>
+
+  <section>
+    <h2>Floating Action Buttons</h2>
+    <div class="row">
+      <md-fab size="small"><md-icon>add</md-icon></md-fab>
+      <md-fab><md-icon>add</md-icon></md-fab>
+      <md-fab size="large"><md-icon>add</md-icon></md-fab>
+      <md-fab size="extended" label="Extended FAB"><md-icon slot="icon">edit</md-icon></md-fab>
+    </div>
+  </section>
+
+  <section>
+    <h2>Checkboxes, Radios, Switches & Sliders</h2>
+    <div class="row">
+      <md-checkbox checked></md-checkbox>
+      <md-radio name="demo-radio" checked></md-radio>
+      <md-radio name="demo-radio"></md-radio>
+      <md-switch selected></md-switch>
+      <md-slider value="50" style="width: 150px;"></md-slider>
+    </div>
+  </section>
+
+  <section>
+    <h2>Chips & Badges</h2>
+    <div class="row">
+      <md-chip>Assist Chip</md-chip>
+      <md-chip selected>Selected</md-chip>
+      <div style="position: relative; display: inline-block;">
+        <md-button variant="outlined">Inbox</md-button>
+        <md-badge value="3" style="position: absolute; top: -4px; right: -4px;"></md-badge>
+      </div>
+      <div style="position: relative; display: inline-block;">
+        <md-icon>notifications</md-icon>
+        <md-badge style="position: absolute; top: 0; right: 0;"></md-badge>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cards</h2>
+    <div class="row">
+      <md-card style="width: 200px;">
+        <h3>Elevated</h3>
+        <p>This is an elevated card.</p>
+      </md-card>
+      <md-card variant="filled" style="width: 200px;">
+        <h3>Filled</h3>
+        <p>This is a filled card.</p>
+      </md-card>
+      <md-card variant="outlined" style="width: 200px;">
+        <h3>Outlined</h3>
+        <p>This is an outlined card.</p>
+      </md-card>
+    </div>
+  </section>
+
+  <section>
+    <h2>Segmented Buttons</h2>
+    <div class="row">
+      <md-segmented-button-set>
+        <md-segmented-button selected>Day</md-segmented-button>
+        <md-segmented-button>Week</md-segmented-button>
+        <md-segmented-button>Month</md-segmented-button>
+      </md-segmented-button-set>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tabs</h2>
+    <md-tabs>
+      <md-tab active>Tab 1</md-tab>
+      <md-tab>Tab 2</md-tab>
+      <md-tab>Tab 3</md-tab>
+    </md-tabs>
+  </section>
+
+  <section>
+    <h2>List</h2>
+    <md-list style="max-width: 300px; border: 1px solid #cac4d0; border-radius: 8px;">
+      <md-list-item headline="List Item 1" supportingText="Supporting text goes here">
+        <md-icon slot="start">person</md-icon>
+      </md-list-item>
+      <md-divider></md-divider>
+      <md-list-item headline="List Item 2">
+        <md-icon slot="start">star</md-icon>
+        <md-icon slot="end">arrow_forward</md-icon>
+      </md-list-item>
+    </md-list>
+  </section>
+
+  <section>
+    <h2>Text Fields & Select</h2>
+    <div class="row">
+      <md-text-field label="Filled" value="Initial value"></md-text-field>
+      <md-text-field variant="outlined" label="Outlined" placeholder="Placeholder"></md-text-field>
+      <md-select label="Select">
+        <option value="1">Option 1</option>
+        <option value="2">Option 2</option>
+      </md-select>
+    </div>
+  </section>
+
+  <section>
+    <h2>Progress Indicators</h2>
+    <div class="row">
+      <md-circular-progress value="0.7"></md-circular-progress>
+      <md-circular-progress indeterminate></md-circular-progress>
+      <md-linear-progress value="0.4" style="flex-grow: 1;"></md-linear-progress>
+      <md-linear-progress indeterminate style="flex-grow: 1;"></md-linear-progress>
+    </div>
+  </section>
+
+  <section>
+    <h2>Dialog & Menu</h2>
+    <div class="row">
+      <md-button variant="outlined" onclick="document.getElementById('demo-dialog').open = true">Open Dialog</md-button>
+      <md-dialog id="demo-dialog">
+        <span slot="headline">Dialog Title</span>
+        <div>This is a simplified Material 3 dialog.</div>
+        <md-button slot="actions" variant="text" onclick="document.getElementById('demo-dialog').open = false">Close</md-button>
+      </md-dialog>
+
+      <div style="position: relative;">
+        <md-button id="menu-button" variant="tonal" onclick="document.getElementById('demo-menu').open = !document.getElementById('demo-menu').open">Toggle Menu</md-button>
+        <md-menu id="demo-menu" style="top: 48px; left: 0;">
+          <md-menu-item>Menu Item 1</md-menu-item>
+          <md-menu-item>Menu Item 2</md-menu-item>
+        </md-menu>
+      </div>
+    </div>
+  </section>
+
+  <script type="module">
+    import './button.js';
+    import './checkbox.js';
+    import './radio.js';
+    import './switch.js';
+    import './slider.js';
+    import './divider.js';
+    import './circular-progress.js';
+    import './linear-progress.js';
+    import './chip.js';
+    import './icon.js';
+    import './icon-button.js';
+    import './fab.js';
+    import './list.js';
+    import './menu.js';
+    import './tabs.js';
+    import './text-field.js';
+    import './select.js';
+    import './dialog.js';
+    import './badge.js';
+    import './card.js';
+    import './segmented-button.js';
+  </script>
+</body>
+</html>
