@@ -1,5 +1,4 @@
 node_modules
-*.js
 !web-test-runner.config.js
 !commitlint.config.js
 *.css
